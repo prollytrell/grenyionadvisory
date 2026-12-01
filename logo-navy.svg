@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="405 200 450 558" width="450" height="558" role="img" aria-label="Grenyion Advisory">
+  <defs>
+    <clipPath id="left"><rect x="400" y="190" width="215" height="580"/></clipPath>
+    <clipPath id="right"><rect x="630" y="190" width="230" height="580"/></clipPath>
+    <clipPath id="inner"><path transform="translate(622 480) scale(1.012) translate(-622 -480)" d="M622 258 L803 318 V440 C803 565 720 640 622 700 C524 640 457 565 457 440 V318 Z"/></clipPath>
+  </defs>
+  <path id="ring" fill-rule="evenodd" fill="#0e2340" clip-path="url(#left)"
+        d="M622 210 L845 288 V440 C845 590 740 680 622 748 C504 680 415 590 415 440 V288 Z
+           M622 258 L803 318 V440 C803 565 720 640 622 700 C524 640 457 565 457 440 V318 Z"/>
+  <path fill-rule="evenodd" fill="#5cb84a" clip-path="url(#right)"
+        d="M622 210 L845 288 V440 C845 590 740 680 622 748 C504 680 415 590 415 440 V288 Z
+           M622 258 L803 318 V440 C803 565 720 640 622 700 C524 640 457 565 457 440 V318 Z"/>
+  <path fill="#0e2340" d="M719 356 A133 133 0 1 0 630 588 L630 543 A88 88 0 1 1 689 390 Z"/>
+  <rect fill="#0e2340" x="630" y="442" width="127" height="40"/>
+  <path fill="#5cb84a" stroke="#5cb84a" stroke-width="3" clip-path="url(#inner)" d="M757 497 H700 V548 H645 V600 H590 V652 H604 L630 676 V770 H900 V497 Z"/>
+</svg>
