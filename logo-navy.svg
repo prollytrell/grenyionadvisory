@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="405 199 448 560" width="448" height="560" role="img" aria-label="Grenyion Advisory">
+  <defs>
+    <clipPath id="ga-l"><rect x="400" y="190" width="221.5" height="580"/></clipPath>
+    <clipPath id="ga-r"><rect x="635" y="190" width="230" height="580"/></clipPath>
+  </defs>
+  <path fill="#0e2340" fill-rule="evenodd" clip-path="url(#ga-l)" d="M629 209 L843 289 V450 C843 565 785 660 629 749 C473 660 415 565 415 450 V289 Z M629 254 L802 318 V445 C802 540 728 630 629 694 C530 630 456 540 456 445 V318 Z"/>
+  <path fill="#5cb84a" fill-rule="evenodd" clip-path="url(#ga-r)" d="M629 209 L843 289 V450 C843 565 785 660 629 749 C473 660 415 565 415 450 V289 Z M629 254 L802 318 V445 C802 540 728 630 629 694 C530 630 456 540 456 445 V318 Z"/>
+  <path fill="#0e2340" d="M715.5 355.1 A133 133 0 1 0 587.4 583 L621 583 L621 544.5 A88 88 0 1 1 686.6 389.6 Z"/>
+  <rect fill="#0e2340" x="633" y="442" width="122" height="40"/>
+  <path fill="#5cb84a" d="M700 498 H754 C753 565 688 640 620 686 L577 655 L589 647 V599 H645 V548 H700 Z"/>
+</svg>

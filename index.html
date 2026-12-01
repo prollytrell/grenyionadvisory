@@ -1,84 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Grenyion Advisory - Home</title>
-  <link rel="stylesheet" href="/styles.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grenyion Advisory | Cybersecurity risk assessments for small organizations</title>
+  <meta name="description" content="Plain-English cybersecurity and AI risk assessments for nonprofits, startups and small businesses. Find your top risks and get a prioritized plan. Start with a free review.">
+  <link rel="canonical" href="https://grenyionadvisory.com/">
+  <meta property="og:title" content="Grenyion Advisory | Cybersecurity risk assessments for small organizations">
+  <meta property="og:description" content="Plain-English cybersecurity and AI risk assessments for nonprofits, startups and small businesses. Find your top risks and get a prioritized plan. Start with a free review.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://grenyionadvisory.com/">
+  <meta property="og:image" content="https://grenyionadvisory.com/logo-navy.png">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-
 <body>
 
-<header>
-  <h1 class="logo">
-    <a href="/">
-      <img src="/logo.png" alt="Grenyion Advisory Logo">
-      <span>Grenyion Advisory</span>
-    </a>
-  </h1>
-
-  <nav>
-    <a href="/" class="active">Home</a>
-    <a href="/services">Services</a>
-    <a href="/about">About</a>
-    <a href="/contact">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/logo.png" alt="" width="42" height="42"><span>Grenyion Advisory</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/services/">Services</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn btn-primary" href="/free-review/">Get a free review</a>
+    </nav>
+  </div>
 </header>
 
-<!-- HERO -->
+<main>
+
 <section class="hero">
-  <h2>Practical Cybersecurity & Risk Guidance</h2>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Know your biggest security risks. Know what to fix first.</h1>
+      <p class="lede">I help nonprofits, startups and small businesses find the gaps that matter most and fix them in the right order. You get a short, prioritized plan you can act on, with no jargon.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/free-review/">Get a free security &amp; AI risk review</a>
+        <a class="btn btn-secondary" href="/services/">See services and pricing</a>
+      </div>
+      <p class="reach">Run by a lead security analyst with Google Cloud security and CompTIA CySA+ certifications. Serving clients in the U.S. and Jamaica.</p>
+    </div>
 
-  <p>
-    Helping nonprofits and startups understand their risks, improve security, 
-    and build a strong foundation—without unnecessary complexity.
-  </p>
-
-  <a class="cta" href="/free-review">Start with a Free Security Review</a>
+    <figure class="report" aria-label="Example of what a findings summary looks like">
+      <div class="report-head"><strong>Findings summary</strong><span>Example only</span></div>
+      <div class="finding">
+        <span class="sev high">High</span>
+        <div><p class="issue">Shared admin account for email and donor database</p><p class="fix">Give each person their own login and turn on MFA this week.</p></div>
+      </div>
+      <div class="finding">
+        <span class="sev high">High</span>
+        <div><p class="issue">Backups never tested; one copy on the same server</p><p class="fix">Add an off-site copy and do a test restore every quarter.</p></div>
+      </div>
+      <div class="finding">
+        <span class="sev med">Medium</span>
+        <div><p class="issue">Staff paste client data into public AI tools</p><p class="fix">Adopt a one-page AI use policy and choose approved tools.</p></div>
+      </div>
+      <div class="finding">
+        <span class="sev low">Low</span>
+        <div><p class="issue">No written incident response contact list</p><p class="fix">Use the starter IR plan included in your policy pack.</p></div>
+      </div>
+      <p class="report-foot">Every finding comes with a plain-English explanation and a priority.</p>
+    </figure>
+  </div>
 </section>
 
-<!-- VALUE SECTION -->
-<section>
-  <h3>What We Focus On</h3>
-
-  <ul>
-    <li>Security risk identification and prioritization</li>
-    <li>Clear, business-focused recommendations</li>
-    <li>Policy development and guidance</li>
-    <li>AI risk awareness and governance</li>
-  </ul>
+<section class="section alt">
+  <div class="wrap split">
+    <div>
+      <h2>Security help that fits a small team</h2>
+      <p>Most small organizations don't need a 90-page audit or a full-time security hire. They need to know which few things put them at real risk, and what to do about them with the time and budget they have.</p>
+    </div>
+    <ul class="list-plain">
+      <li><strong>Prioritized, not overwhelming</strong>Your top 3 to 5 risks, ranked by impact, so you know where to start.</li>
+      <li><strong>Written for decision-makers</strong>Plain language your board, director or founder can read and act on.</li>
+      <li><strong>Includes AI risk</strong>How your team uses ChatGPT, Copilot, Claude and similar tools, and how to keep data safe.</li>
+      <li><strong>Leaves you with documents</strong>A starter policy pack: passwords, acceptable use, incident response, data protection and AI use.</li>
+    </ul>
+  </div>
 </section>
 
-<!-- APPROACH -->
-<section>
-  <h3>Our Approach</h3>
-
-  <p>
-    Security doesn't need to be overly technical or complicated. The goal is to
-    understand what matters, identify the biggest risks, and take practical steps
-    to improve over time.
-  </p>
-
-  <p>
-    Grenyion Advisory focuses on clarity, simplicity, and real-world application.
-    Every recommendation is aligned to your organization's size, goals, and constraints.
-  </p>
+<section class="section">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Questionnaire</h3><p>A short intake form about your organization, tools, data and AI use. It takes about 15 minutes.</p></li>
+      <li><h3>Review</h3><p>I review your answers against practical security baselines like NIST CSF and CIS Controls.</p></li>
+      <li><h3>Findings</h3><p>You get your top risks, why each one matters, and recommended fixes in priority order.</p></li>
+      <li><h3>Walkthrough</h3><p>An optional call to go over the findings and plan your next steps together.</p></li>
+    </ol>
+  </div>
 </section>
 
-<!-- CTA -->
-<section>
-  <h3>Start Improving Your Security Today</h3>
-
-  <p>
-    Get a clear view of your organization's risks and actionable next steps—no technical expertise required.
-  </p>
-
-  <a class="cta" href="/free-review">Get Your Free Security Review</a>
+<section class="section alt">
+  <div class="wrap split">
+    <div>
+      <h2>Who I work with</h2>
+      <p>Organizations with sensitive data and no dedicated security staff.</p>
+      <div class="audience">
+        <span>Nonprofits with donor or client data</span>
+        <span>Early-stage startups</span>
+        <span>Professional services firms</span>
+        <span>Healthcare-adjacent and tax practices</span>
+        <span>Teams adopting AI tools</span>
+        <span>Jamaican small businesses</span>
+      </div>
+    </div>
+    <div class="portrait-card">
+      <img src="/logo.png" alt="" width="64" height="64">
+      <h3>Terrell Grenyion, founder</h3>
+      <p>I investigate real security incidents for client organizations every day as a lead analyst at a managed security provider. I bring that frontline view, plus a master's in Information Systems, to small organizations that can't staff a security team.</p>
+      <a class="btn btn-secondary" style="border-color:#c9d5e3;color:#fff" href="/about/">More about me</a>
+    </div>
+  </div>
 </section>
 
-<footer>
-  <p>© 2026 Grenyion Advisory</p>
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Find out where you stand, in plain English.</h2>
+    <p class="lede">Fill out a short questionnaire. You get your top risks and what to do first. It's free and there's no obligation.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/free-review/">Start my free review</a>
+      <a class="btn btn-secondary" href="mailto:terrell@grenyionadvisory.com">Email me a question</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Grenyion Advisory LLC &middot; Practical security and risk guidance for small organizations</p>
+    <p><a href="mailto:terrell@grenyionadvisory.com">terrell@grenyionadvisory.com</a></p>
+  </div>
 </footer>
 
 <script src="/script.js"></script>

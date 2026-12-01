@@ -1,331 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grenyion Advisory - Free Security Review</title>
-  <link rel="stylesheet" href="/styles.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Security & AI Risk Review | Grenyion Advisory</title>
+  <meta name="description" content="Answer a short questionnaire and get your top 3 to 5 security risks, an AI usage review and prioritized recommendations. Free, with no obligation.">
+  <link rel="canonical" href="https://grenyionadvisory.com/free-review/">
+  <meta property="og:title" content="Free Security & AI Risk Review | Grenyion Advisory">
+  <meta property="og:description" content="Answer a short questionnaire and get your top 3 to 5 security risks, an AI usage review and prioritized recommendations. Free, with no obligation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://grenyionadvisory.com/free-review/">
+  <meta property="og:image" content="https://grenyionadvisory.com/logo-navy.png">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
-  <style>
-    /* Hero: custom background image for this page */
-    .hero {
-      background:
-        linear-gradient(180deg, rgba(2, 11, 31, 0.62) 0%, rgba(1, 7, 20, 0.78) 100%),
-        url('/herobglandingpage.png') center center / cover no-repeat;
-    }
-
-    /* Remove pulsing circle on this page */
-    .hero::before {
-      display: none !important;
-    }
-
-    .roadmap {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr 120px 1fr;
-      grid-template-rows: auto auto;
-      gap: 40px 20px;
-      align-items: center;
-      margin: 38px 0 34px;
-    }
-
-    .roadmap-step {
-      position: relative;
-      min-height: 235px;
-      padding: 28px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
-      background: linear-gradient(180deg, rgba(12, 38, 72, 0.92), rgba(4, 17, 36, 0.92));
-      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
-      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .roadmap-step:hover {
-      transform: translateY(-6px);
-      border-color: rgba(92, 190, 79, 0.45);
-      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
-    }
-
-    .lower-step {
-      margin-top: 28px;
-    }
-
-    .step-number {
-      position: absolute;
-      top: 18px;
-      right: 20px;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: rgba(245, 248, 252, 0.55);
-    }
-
-    .step-icon {
-      width: 48px;
-      height: 48px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 18px;
-      border-radius: 12px;
-      background: rgba(92, 190, 79, 0.12);
-      border: 1px solid rgba(92, 190, 79, 0.32);
-      color: #5cbe4f;
-    }
-
-    .step-icon svg {
-      width: 23px;
-      height: 23px;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .roadmap-step h4 { margin-bottom: 10px; }
-    .roadmap-step p  { margin-bottom: 0; }
-
-    .roadmap-cta {
-      display: block;
-      width: fit-content;
-      margin: 40px auto 0;
-      text-align: center;
-    }
-
-    .who-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-
-    .who-card {
-      padding: 24px;
-      border-radius: 14px;
-      background: linear-gradient(180deg, rgba(12, 38, 72, 0.92), rgba(4, 17, 36, 0.92));
-      border: 1px solid rgba(255,255,255,0.08);
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      min-height: 180px;
-    }
-
-    .benefits-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 30px;
-    }
-
-    .check-item {
-      position: relative;
-      padding-left: 28px;
-      margin-bottom: 12px;
-    }
-
-    .check-item:before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 6px;
-      width: 16px;
-      height: 16px;
-      border-left: 2px solid #5cbe4f;
-      border-bottom: 2px solid #5cbe4f;
-      transform: rotate(-45deg);
-    }
-
-    @media (max-width: 900px) {
-      .who-grid       { grid-template-columns: 1fr 1fr; }
-      .benefits-grid  { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 850px) {
-      .roadmap        { grid-template-columns: 1fr; gap: 18px; }
-      .lower-step     { margin-top: 0; }
-    }
-  </style>
+  <link rel="stylesheet" href="/styles.css">
 </head>
-
 <body>
 
-<header>
-  <h1 class="logo">
-    <a href="/">
-      <img src="/logo.png" alt="Grenyion Advisory Logo">
-      <span>Grenyion Advisory</span>
-    </a>
-  </h1>
-
-  <nav>
-    <a href="/">Home</a>
-    <a href="/services">Services</a>
-    <a href="/about">About</a>
-    <a href="/contact">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/logo.png" alt="" width="42" height="42"><span>Grenyion Advisory</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/services/">Services</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn btn-primary" href="/free-review/">Get a free review</a>
+    </nav>
+  </div>
 </header>
 
-<!-- HERO -->
+<main>
+
 <section class="hero">
-  <h2>Free Security & AI Risk Review</h2>
-  <p>No technical expertise required.</p>
-
-  <a class="cta" href="#form">Get Your Free Security Review</a>
-
-  <p style="max-width:700px; margin-top:20px;">
-    Identify your top security risks, understand how AI impacts your organization, and get simple, actionable steps to improve—all without complexity.
-  </p>
-</section>
-
-<!-- WHAT YOU GET -->
-<section>
-  <h3>What You Get</h3>
-
-  <div class="benefits-grid">
+  <div class="wrap hero-grid">
     <div>
-      <p class="check-item">Identification of your top 3–5 security risks</p>
-      <p class="check-item">Clear explanation of each risk in plain language</p>
-      <p class="check-item">Prioritized recommendations</p>
-      <p class="check-item">AI usage risk review (Claude, ChatGPT, Copilot, etc.)</p>
+      <h1>Free Security &amp; AI Risk Review</h1>
+      <p class="lede">Answer a 15-minute questionnaire. You get a short written review with your top risks and what to do first. No technical knowledge needed.</p>
+      <div class="actions"><a class="btn btn-primary" href="#form">Start the questionnaire</a></div>
+      <p class="reach">Built for nonprofits, startups and small businesses without a security team.</p>
     </div>
-    <div>
-      <p class="check-item">Guidance on safe AI usage</p>
-      <p class="check-item">Policy starter pack (Password, AUP, IR, Data Protection, AI Use)</p>
-      <p class="check-item">Optional walkthrough call</p>
-      <p class="check-item"><strong>Discounted rates on follow-up services (limited-time after your review)</strong></p>
+    <div class="portrait-card">
+      <h3>What you'll receive</h3>
+      <ul class="checks" style="color:#dbe5f0">
+        <li>Your top 3 to 5 security risks, in plain language</li>
+        <li>An AI usage risk review (ChatGPT, Copilot, Claude and others)</li>
+        <li>Prioritized recommendations</li>
+        <li>A policy starter pack</li>
+        <li>An optional walkthrough call</li>
+        <li>Discounted rates on follow-up services for a limited time after your review</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- WHO IT'S FOR -->
-<section>
-  <h3>Who This Is For</h3>
-
-  <div class="who-grid">
-
-    <div class="who-card">
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <circle cx="12" cy="8" r="4"/>
-          <path d="M4 20c2-4 14-4 16 0"/>
-        </svg>
-      </div>
-      <p>Nonprofits handling donor or community data</p>
-    </div>
-
-    <div class="who-card">
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M3 12h18"/>
-          <path d="M12 3v18"/>
-        </svg>
-      </div>
-      <p>Startups moving fast without dedicated security</p>
-    </div>
-
-    <div class="who-card">
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6z"/>
-        </svg>
-      </div>
-      <p>Organizations using AI tools without clear guidelines</p>
-    </div>
-
-    <div class="who-card">
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M21 15a4 4 0 0 1-4 4H7l-4 4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>
-        </svg>
-      </div>
-      <p>Teams looking for clarity without technical overwhelm</p>
-    </div>
-
+<section class="section alt">
+  <div class="wrap">
+    <h2>What to expect</h2>
+    <ol class="steps">
+      <li><h3>Questionnaire</h3><p>Tell me about your organization, tools, security basics and AI use.</p></li>
+      <li><h3>Review</h3><p>I review your answers and prepare your findings.</p></li>
+      <li><h3>Results</h3><p>Your written review arrives by email.</p></li>
+      <li><h3>Optional call</h3><p>We go over the findings and talk through next steps.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- WHAT TO EXPECT -->
-<section>
-  <h3>What to Expect</h3>
-
-  <div class="roadmap">
-
-    <div class="roadmap-step">
-      <span class="step-number">01</span>
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M9 11l3 3L22 4"/>
-          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
-        </svg>
-      </div>
-      <h4>Questionnaire</h4>
-      <p>Answer a short intake form about your organization, tools, security basics, and AI usage.</p>
+<section class="section" id="form">
+  <div class="wrap">
+    <h2>Start your free review</h2>
+    <p>Your answers are confidential and used only to prepare your review.</p>
+    <div class="form-shell">
+      <iframe data-tally-src="https://tally.so/embed/GxoOPj?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="1258" frameborder="0" marginheight="0" marginwidth="0" title="Free Security &amp; AI Risk Review"></iframe>
     </div>
-
-    <div class="roadmap-step">
-      <span class="step-number">02</span>
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M12 2l8 4v6c0 5-3.5 9.5-8 10-4.5-.5-8-5-8-10V6z"/>
-          <path d="M9 12l2 2 4-5"/>
-        </svg>
-      </div>
-      <h4>Review</h4>
-      <p>Receive a structured Security & AI Risk Review with your top risks and prioritized recommendations.</p>
-    </div>
-
-    <div class="roadmap-step lower-step">
-      <span class="step-number">03</span>
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M21 15a4 4 0 0 1-4 4H7l-4 4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>
-          <path d="M8 9h8"/>
-          <path d="M8 13h5"/>
-        </svg>
-      </div>
-      <h4>Optional Consult</h4>
-      <p>Jump on a walkthrough call to refine findings, clarify priorities, and discuss your next move.</p>
-    </div>
-
-    <div class="roadmap-step lower-step">
-      <span class="step-number">04</span>
-      <div class="step-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-          <path d="M3 17l6-6 4 4 8-8"/>
-          <path d="M14 7h7v7"/>
-          <path d="M5 21h14"/>
-        </svg>
-      </div>
-      <h4>Next Steps</h4>
-      <p>Leave with practical improvements, policy direction, and a clear path toward stronger security governance.</p>
-    </div>
-
   </div>
-
-  <a class="cta roadmap-cta" href="#form">Get Your Free Security Review</a>
 </section>
+<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc})};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
 
-<!-- FORM -->
-<section id="form">
-  <h3>Start Your Free Security Review</h3>
+</main>
 
-  <iframe data-tally-src="https://tally.so/embed/GxoOPj?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="1258" frameborder="0" marginheight="0" marginwidth="0" title="Free Security & AI Risk Review"></iframe>
-  <script>
-    var d=document,w="https://tally.so/widgets/embed.js",v=function(){
-      "undefined"!=typeof Tally
-        ? Tally.loadEmbeds()
-        : d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function(e){e.src=e.dataset.tallySrc});
-    };
-    if("undefined"!=typeof Tally) v();
-    else if(d.querySelector('script[src="'+w+'"]')==null){
-      var s=d.createElement("script");
-      s.src=w; s.onload=v; s.onerror=v; d.body.appendChild(s);
-    }
-  </script>
-</section>
-
-<footer>
-  <p>© 2026 Grenyion Advisory</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; 2026 Grenyion Advisory LLC &middot; Practical security and risk guidance for small organizations</p>
+    <p><a href="mailto:terrell@grenyionadvisory.com">terrell@grenyionadvisory.com</a></p>
+  </div>
 </footer>
 
 <script src="/script.js"></script>
