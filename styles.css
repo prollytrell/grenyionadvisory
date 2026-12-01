@@ -20,7 +20,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
 
 body {
@@ -95,12 +95,12 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .report-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 12px; margin-bottom: 4px; }
 .report-head strong { font-family: var(--display); color: var(--ink); font-size: 1.1rem; font-weight: 500; }
 .report-head span { font-size: .82rem; color: var(--muted); }
-.finding { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.finding { display: grid; grid-template-columns: 5.25rem minmax(0, 1fr); gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
 .finding:last-of-type { border-bottom: 0; }
 .finding p { margin: 0; font-size: .95rem; }
 .finding .issue { color: var(--ink); font-weight: 600; }
 .finding .fix { color: var(--green); }
-.sev { align-self: start; text-align: center; font-size: .78rem; font-weight: 600; padding: 4px 0; border-radius: 4px; }
+.sev { align-self: start; text-align: center; font-size: .78rem; font-weight: 600; padding: 4px 8px; border-radius: 4px; white-space: nowrap; }
 .sev.high { background: var(--red-soft); color: var(--red); }
 .sev.med  { background: var(--amber-soft); color: var(--amber); }
 .sev.low  { background: var(--green-soft); color: var(--green); }
@@ -108,7 +108,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .report { margin: 0; }
 @media (max-width: 520px) {
   .report { padding: 18px 16px 12px; transform: none; }
-  .finding { grid-template-columns: 58px 1fr; gap: 10px; }
+  .finding { grid-template-columns: 4.75rem minmax(0, 1fr); gap: 10px; }
   .report-head { flex-wrap: wrap; }
 }
 
@@ -137,7 +137,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .audience span { background: var(--sheet); border: 1px solid var(--rule); border-radius: 999px; padding: 8px 16px; font-weight: 500; color: var(--ink); font-size: .95rem; }
 
 /* ---------- Services ---------- */
-.offers { display: grid; gap: 0; margin-top: 32px; border-top: 2px solid var(--ink); }
+.offers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 32px; border-top: 2px solid var(--ink); }
 .offer { display: grid; grid-template-columns: 1.1fr 1.3fr auto; gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--rule); align-items: start; }
 .offer h3 { margin-bottom: 6px; font-size: 1.45rem; }
 .offer .price { font-family: var(--display); color: var(--ink); font-weight: 500; font-size: 1.05rem; }
@@ -147,7 +147,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .offer.featured { background: var(--sheet); margin-inline: -16px; padding-inline: 16px; border: 1px solid var(--rule); border-bottom-color: var(--rule); border-radius: 6px; }
 .tag { display: inline-block; font-size: .8rem; font-weight: 600; color: var(--green); background: var(--green-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
 @media (max-width: 860px) {
-  .offer { grid-template-columns: 1fr; gap: 14px; }
+  .offer { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .offer.featured { margin-inline: -12px; padding-inline: 12px; }
 }
 
@@ -206,3 +206,19 @@ html, body { overflow-x: hidden; }
   .portrait-card { padding: 24px; }
 }
 .form-shell iframe { display: block; width: 100%; border: 0; }
+
+/* Long words and URLs never push layouts sideways */
+h1, h2, h3, p, li, a { overflow-wrap: anywhere; }
+.btn { max-width: 100%; white-space: normal; }
+
+/* Samsung Internet and some Android browsers force their own dark mode
+   unless the site declares dark styles itself. Declaring them here with
+   the same light palette keeps the design exactly as built. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light only;
+    --ink: #0e2340; --ink-2: #33475f; --muted: #5d6f85;
+    --paper: #f2f5f8; --sheet: #ffffff; --rule: #d8e0e8;
+  }
+  body { background: #f2f5f8; color: #33475f; }
+}
