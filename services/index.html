@@ -14,17 +14,16 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://grenyionadvisory.com/services/">
   <meta property="og:image" content="https://grenyionadvisory.com/logo-navy.png">
-  <link rel="icon" href="/favicon.ico?v=20261201c" type="image/x-icon">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261201c">
+  <link rel="icon" href="/favicon.ico?v=20261201d" type="image/x-icon">
+  <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=20261201d">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/logo.png?v=20261201c" alt="Grenyion Advisory logo" width="42" height="42"><span>Grenyion Advisory</span></a>
+    <a class="brand" href="/"><img src="/logo.png?v=20261201d" alt="Grenyion Advisory logo" width="42" height="42"><span>Grenyion Advisory</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="/services/" aria-current="page">Services</a>
@@ -44,68 +43,78 @@
   </div>
 </section>
 
-<section class="section alt" style="padding-top:40px">
+<section class="section alt tiers-section">
   <div class="wrap">
-    <div class="offers">
+    <p class="eyebrow">Free to ongoing support</p>
+    <ol class="tiers">
 
-      <article class="offer">
-        <div><h3>Free Security &amp; AI Risk Review</h3><p class="price free">Free</p></div>
-        <div>
-          <p>A quick, questionnaire-based look at where you stand.</p>
+      <li class="tier">
+        <div class="tier-mark"><span class="dot filled"></span>Free</div>
+        <article class="tier-card">
+          <h3>Free Security &amp; AI Risk Review</h3>
+          <p class="price free">Free</p>
+          <p class="tier-desc">A quick, questionnaire-based look at where you stand today.</p>
           <ul class="checks">
-            <li>Your top 3 to 5 security risks, in plain language</li>
-            <li>A review of how your team uses AI tools</li>
+            <li>Top 3 to 5 risks, in plain English</li>
+            <li>AI tool usage review</li>
             <li>Prioritized recommendations</li>
-            <li>Optional 20-minute walkthrough call</li>
+            <li>Optional 20-minute walkthrough</li>
           </ul>
-        </div>
-        <a class="btn btn-primary" href="/free-review/">Start free review</a>
-      </article>
+          <a class="btn btn-primary" href="/free-review/">Start free review</a>
+        </article>
+      </li>
 
-      <article class="offer featured">
-        <div><span class="tag">Most requested</span><h3>Security Health &amp; Risk Assessment</h3><p class="price">From US$500, fixed price</p></div>
-        <div>
-          <p>A structured assessment of your people, processes and technology, with a written report you can share with leadership or funders.</p>
+      <li class="tier featured">
+        <div class="tier-mark"><span class="dot"></span>Starter</div>
+        <article class="tier-card">
+          <span class="tag">Most requested</span>
+          <h3>Security Health &amp; Risk Assessment</h3>
+          <p class="price">From US$500, fixed price</p>
+          <p class="tier-desc">A structured review of your people, processes and technology, with a written report.</p>
           <ul class="checks">
-            <li>Interviews and a review of your key systems and accounts</li>
-            <li>Top risks ranked by likelihood and impact</li>
-            <li>A 30/60/90-day remediation plan</li>
-            <li>Starter policy pack tailored to you (passwords, acceptable use, incident response, data protection, AI use)</li>
-            <li>A results walkthrough with your team</li>
+            <li>Interviews and key systems review</li>
+            <li>Risks ranked by likelihood and impact</li>
+            <li>30/60/90-day remediation plan</li>
+            <li>Tailored starter policy pack</li>
+            <li>Results walkthrough with your team</li>
           </ul>
-        </div>
-        <a class="btn btn-primary" href="/contact/">Request a quote</a>
-      </article>
+          <a class="btn btn-secondary" href="/contact/">Request a quote</a>
+        </article>
+      </li>
 
-      <article class="offer">
-        <div><h3>Risk Register &amp; Policy Package</h3><p class="price">Quoted per scope</p></div>
-        <div>
-          <p>For organizations getting ready for a client security questionnaire, cyber insurance, a grant requirement or a first compliance effort.</p>
+      <li class="tier">
+        <div class="tier-mark"><span class="dot"></span>Extended</div>
+        <article class="tier-card">
+          <h3>Risk Register &amp; Policy Package</h3>
+          <p class="price">Quoted per scope</p>
+          <p class="tier-desc">For client questionnaires, cyber insurance, grant requirements or a first compliance effort.</p>
           <ul class="checks">
-            <li>A full risk register you can maintain</li>
-            <li>Policies customized to how you actually operate</li>
+            <li>Full risk register you can maintain</li>
+            <li>Policies fitted to how you operate</li>
             <li>Mapping to NIST CSF or CIS Controls</li>
             <li>Implementation guidance</li>
           </ul>
-        </div>
-        <a class="btn btn-secondary" href="/contact/">Discuss scope</a>
-      </article>
+          <a class="btn btn-secondary" href="/contact/">Discuss scope</a>
+        </article>
+      </li>
 
-      <article class="offer">
-        <div><h3>Ongoing Security Advisory</h3><p class="price">Monthly retainer</p></div>
-        <div>
-          <p>A security advisor on call, without the cost of a full-time hire.</p>
+      <li class="tier">
+        <div class="tier-mark"><span class="dot"></span>Ongoing</div>
+        <article class="tier-card">
+          <h3>Ongoing Security Advisory</h3>
+          <p class="price">Monthly retainer</p>
+          <p class="tier-desc">A security advisor on call, without the cost of a full-time hire.</p>
           <ul class="checks">
             <li>Monthly check-in and risk updates</li>
-            <li>Help with security questionnaires and vendor reviews</li>
+            <li>Questionnaire and vendor review help</li>
             <li>Policy upkeep and staff guidance</li>
-            <li>A second opinion before you buy security tools</li>
+            <li>Second opinion on security purchases</li>
           </ul>
-        </div>
-        <a class="btn btn-secondary" href="/contact/">Ask about availability</a>
-      </article>
+          <a class="btn btn-secondary" href="/contact/">Ask about availability</a>
+        </article>
+      </li>
 
-    </div>
+    </ol>
   </div>
 </section>
 
@@ -141,6 +150,6 @@
   </div>
 </footer>
 
-<script src="/script.js?v=20261201c"></script>
+<script src="/script.js?v=20261201d"></script>
 </body>
 </html>
