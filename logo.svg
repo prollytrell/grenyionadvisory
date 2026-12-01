@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <g fill="none" stroke-linejoin="miter" stroke-linecap="butt">
+    <!-- white shield band: left side + top, broken at upper right -->
+    <path d="M70 206 C40 186 22 160 22 128 V52 L100 22 L178 52 V82" stroke="var(--w,#ffffff)" stroke-width="14"/>
+    <!-- green band: right side down to the point -->
+    <path d="M178 104 V128 C178 172 148 206 100 226 C88 221 76 214 66 206" stroke="#5cb84a" stroke-width="14"/>
+    <!-- G -->
+    <path d="M136 94 A48 48 0 1 0 80 170" stroke="var(--w,#ffffff)" stroke-width="14"/>
+    <path d="M100 126 H134" stroke="var(--w,#ffffff)" stroke-width="14"/>
+    <!-- staircase rising to the G's crossbar -->
+    <path d="M66 207 V198 H82 V184 H98 V170 H114 V156 H130 V142 H146 V112" stroke="#5cb84a" stroke-width="11"/>
+  </g>
+</svg>
