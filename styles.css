@@ -1,6 +1,7 @@
 /* Grenyion Advisory — "plain-English risk report" theme */
 
 :root {
+  color-scheme: light only;  /* keep the light design even when a phone forces dark mode */
   --ink: #0e2340;        /* brand navy, headings + header */
   --ink-2: #33475f;      /* body text */
   --muted: #5d6f85;
@@ -143,7 +144,7 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .offer .price.free { color: var(--green); }
 .offer .checks { margin: 0; }
 .offer .btn { white-space: nowrap; }
-.offer.featured { background: var(--sheet); margin-inline: -24px; padding-inline: 24px; border: 1px solid var(--rule); border-bottom-color: var(--rule); border-radius: 6px; }
+.offer.featured { background: var(--sheet); margin-inline: -16px; padding-inline: 16px; border: 1px solid var(--rule); border-bottom-color: var(--rule); border-radius: 6px; }
 .tag { display: inline-block; font-size: .8rem; font-weight: 600; color: var(--green); background: var(--green-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
 @media (max-width: 860px) {
   .offer { grid-template-columns: 1fr; gap: 14px; }
@@ -181,3 +182,27 @@ p { margin: 0 0 1em; max-width: 64ch; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 .toast strong { display: block; margin-bottom: 2px; }
 .toast button { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: #9fb0c4; font-size: 1rem; cursor: pointer; }
+
+/* ---------- Responsive refinements ---------- */
+html, body { overflow-x: hidden; }
+.offer > .btn { justify-self: start; align-self: start; }
+@media (max-width: 900px) {
+  .report { max-width: 560px; transform: none; }
+  .hero-grid { gap: 40px; }
+}
+@media (min-width: 600px) and (max-width: 900px) {
+  .hero .lede { max-width: 60ch; }
+  .split { gap: 20px; }
+  .section { padding: 64px 0; }
+}
+@media (max-width: 600px) {
+  body { font-size: 1rem; }
+  .section { padding: 52px 0; }
+  .hero { padding: 36px 0 48px; }
+  .actions .btn { width: 100%; text-align: center; }
+  .offer > .btn { width: 100%; text-align: center; }
+  .cta-band h2 { font-size: 1.7rem; }
+  .site-footer .wrap { flex-direction: column; }
+  .portrait-card { padding: 24px; }
+}
+.form-shell iframe { display: block; width: 100%; border: 0; }
