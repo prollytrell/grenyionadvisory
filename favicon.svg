@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 99.5 825 825">
+  <style>.lens{fill:#0E2340}@media (prefers-color-scheme:dark){.lens{fill:#FFFFFF}}</style>
+  <path class="lens" d="M245 160H585L525 260H305L165 512L305 764H525L585 864H245L50 512Z"/>
+  <path class="lens" d="M495 280H710L855 512L710 744H495L555 644H655L735 512L655 380H555Z"/>
+  <path fill="#277533" d="M400 414L498 512L400 610L302 512Z"/>
+</svg>
